@@ -46,7 +46,7 @@ async function directvJson(day, time = 0) {
       ...commonHeaders,
       accept: "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
       "accept-encoding": "gzip, deflate, br",
-      host: "www.directv.com.pe",
+      host: "www.directv.com.uy",
       pragma: "no-cache",
       referer: "https://www.google.com/",
       "sec-fetch-dest": "document",
