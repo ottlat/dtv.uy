@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2027-01-01T23:50:17.357Z",
+  "source": "DIRECTV Uruguay",
+  "timezoneSource": "America/Montevideo (UTC-03:00)",
+  "outputTimezone": "UTC (+0000)",
+  "status": "actualizado",
+  "extractionError": null,
+  "totalChannels": 619,
+  "totalProgrammes": 35669,
+  "overlappingProgrammes": 2,
+  "channelIdPrefix": "directv.uy.",
+  "foreignCountryIds": 0
+}
